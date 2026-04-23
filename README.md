@@ -1,6 +1,8 @@
-# Room.io 🏠
+# Room.io
 
-> **Manage your room, together** — A full-stack bachelor room sharing platform
+> Manage your room, together. A full-stack bachelor room sharing platform.
+
+Room.io helps roommates create shared rooms, invite members with join codes, track shared expenses, calculate dues, manage permissions, and settle balances.
 
 ## Quick Start
 
@@ -8,7 +10,7 @@
 ```bash
 cd backend
 npm install
-# Configure .env (copy from .env.example)
+# Configure .env from .env.example
 npm run dev
 ```
 
@@ -19,30 +21,33 @@ npm install
 npx expo start --web
 ```
 
-### Requirements
-- Node.js 18+
-- MySQL 8+ (local or Docker)
+## Requirements
 
-### Default Super Admin
+- Node.js 18+
+- MySQL 8+
+
+## Default Super Admin
+
 - Email: `admin@room.io`
 - Password: `SuperAdmin123!`
 
 ## Tech Stack
 
 | Layer | Technology |
-|-------|-----------|
-| Frontend | React Native (Expo) |
+| --- | --- |
+| Frontend | React Native with Expo |
 | Navigation | React Navigation |
 | State | Zustand |
-| Backend | Node.js + Express |
-| Database | MySQL + Sequelize |
-| Auth | JWT + bcrypt |
+| Backend | Node.js with Express |
+| Database | MySQL with Sequelize |
+| Auth | JWT and bcrypt |
 
 ## Features
-- 🏠 Create & join rooms with unique codes
-- 💰 Track shared expenses with equal/custom/percentage splits
-- 👥 Manage members with granular permissions
-- 💳 Net settlement calculations between roommates
-- 🔔 Real-time notifications
-- 🎨 Super Admin style editor
-- 📱 PWA — install from Chrome on mobile
+
+- Create and join rooms with unique join codes
+- Track shared expenses with equal, custom, and percentage splits
+- Manage members with per-room roles and permissions
+- Calculate net settlement balances between roommates
+- Send and read app notifications
+- Edit global styles from the Super Admin style editor
+- Install as a PWA from Chrome on mobile
